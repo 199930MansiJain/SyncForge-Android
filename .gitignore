@@ -1,15 +1,37 @@
+
+# Gradle
+.gradle/
+build/
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Local SDK configuration
 local.properties
+
+# Android build outputs
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+output-metadata.json
+
+# OS and log files
+.DS_Store
+*.log
+
+# Keystore and signing credentials
+*.jks
+*.keystore
+
+# Google Services credentials
+google-services.json
+
+# Profiling
+*.hprof
